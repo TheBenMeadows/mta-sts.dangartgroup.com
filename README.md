@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/mta-sts.dangartgroup.com/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/mta-sts.dangartgroup.com)
+
 <h1 align="center">
   <br>
   📩 A Template to host an MTA-STS Policy file on GitHub
